@@ -12,3 +12,8 @@ TOON (Topology Oriented Object Notation) specification, parser, validator, and d
 ```bash
 pip install code2toon
 ```
+
+## Documentation and Standards
+
+- [Documentation index](docs/README.md)
+- [Error catalog](errors/README.md)
